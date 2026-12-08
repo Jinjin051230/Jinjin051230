@@ -45,14 +45,30 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| 🏢 **3D Isometric Virtual Office** <br/><sub>🚧 In progress</sub> | A personal, iPad-optimized virtual office for managing study, projects, and daily schedule. 22-room campus layout, avatar customization, pastel isometric style, and invite-only sharing with room-level privacy. | React · Three.js |
+| 🏢 **[3D Isometric Virtual Office](https://my-virtual-office-ten.vercel.app)** <br/><sub>🚧 In progress · [code](https://github.com/Jinjin051230/portfolio/tree/main/projects/my-virtual-office)</sub> | A personal, iPad-optimized virtual office for managing study, projects, and daily schedule. 22-room campus layout, avatar customization, pastel isometric style, and invite-only sharing with room-level privacy. | React · Three.js |
+| 🌊 **[Ocean Office](https://github.com/Jinjin051230/portfolio/tree/main/projects/ocean-office)** | A local AI-agent office: sea-animal "employees" (orca, manta, jelly, turtle…) in five teams take on tasks, with live progress on PC and phone. | React · Vite · Node.js |
 | 🌐 **Flask Web App** <br/><sub>🚧 In progress</sub> | A database-backed web application built with Flask — `app.py` routing, `db.py` data layer, and HTML/CSS templates. | Python · Flask · SQL · HTML/CSS |
 | 🗄️ **Oracle Database Integration** | Set up and connected to NJIT's Oracle database environment (VPN, credentials, connection config) and worked with SQL queries against it. | Oracle · SQL |
-| 🌲 **Data Structures in Java** <br/><sub>CS 114</sub> | Implementations of SortedList, Binary Search Tree, sorting algorithms (incl. heap sort), and a maze solver using recursion and stacks. | Java (JDK 17) |
+| 🌲 **[Data Structures in Java](https://github.com/Jinjin051230/portfolio/tree/main/projects/CS113)** <br/><sub>CS 114</sub> | Implementations of SortedList, Binary Search Tree, sorting algorithms (incl. heap sort), and a maze solver using recursion and stacks. | Java (JDK 17) |
 | 🔢 **Singular Value Decomposition** | Decomposed a matrix *A* into *U·S·Vᵀ* and explored what each component represents. | MATLAB |
 | 📊 **Survey Data Analysis** | Statistical analysis of survey responses from ~6,000 participants. | Statistics · Python |
 | 📇 **YWCC Faculty Research Directory** | Organized research opportunities across NJIT Ying Wu College of Computing faculty into a structured, searchable directory for students. | Google Sheets |
 | ⚙️ **Personal Automations** | A weekday morning news + weather briefing and a weekly auto-organizer for my Downloads folder. | Automation · Scheduling |
+
+---
+
+### 📚 Study Pages I Built
+
+Interactive study tools for my NJIT courses — glossaries, concept maps, flashcards and exam drills. [All pages →](https://github.com/Jinjin051230/portfolio/tree/main/documents)
+
+| Course | Pages |
+|---|---|
+| CS 331 Database Systems | [Glossary](https://claude.ai/artifact/2UEZX5LW39vbUS282jBWut) · [Midterm Cram](https://claude.ai/artifact/WjBo4RsumKg4k7H2UHUcr9) · [Concept Map](https://claude.ai/artifact/Ae1YCnDMihg6YKEVQsZvJ3) · [Figure Notes](https://claude.ai/artifact/QV28SuEPkXrWHJFWso82jx) |
+| CS 332 Operating Systems | [OS Atlas](https://claude.ai/artifact/FzxbGEAx7ymbDuSTUMuhdk) · [Glossary](https://claude.ai/artifact/TM8ARFUqF8Cgr5uRBoBq1W) · [Exam Drill](https://claude.ai/artifact/YQE8EUTMBrwAutXLN3JEWo) · [Exam Drill 2](https://claude.ai/artifact/VDm7rHLDbJb1kJbz4EBLog) |
+| CS 280 Programming Languages | [Study Guide](https://claude.ai/artifact/7hx1iNRhwQDb5wubv1TgQY) · [Glossary](https://claude.ai/artifact/KkYXUQbQXw3tpaGm5ASEYk) · [Visual Map](https://claude.ai/artifact/5qHSLhGBWQacGU8rMyJyhQ) · [Midterm Drill](https://claude.ai/artifact/N9TiuniisYAdM5weEz8E16) |
+| CS 241 Discrete Math | [Study Page](https://claude.ai/artifact/DpNPRu6iaPZgFuq6ejSGrR) |
+| MATH 244 Probability | [Study Page](https://claude.ai/artifact/4QP8s4pThcbf597eRbq977) |
+| English | [Oxford 5000 Vocabulary](https://claude.ai/artifact/QJNBBscKpmvkXKB4355UKM) |
 
 ---
 
